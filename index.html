@@ -9,45 +9,66 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="tape"></div>
   <main>
-    <header>
-      <img src="icon.png" alt="" width="64" height="64">
-      <h1>Slippery When Fur</h1>
-    </header>
+    <button id="cat" type="button" aria-label="Make the cat slip">
+      <img src="img/fur_smug.png" alt="">
+    </button>
+    <p id="count" aria-live="polite">psst... poke the cat</p>
+
+    <h1>Slippery When Fur</h1>
 
     <img class="art" src="banner.jpg" alt="A fluffy white critter lying on a tiled floor while a finger points at it" width="720" height="540">
 
-    <p>A Roblox infection game. Step into a puddle, get flung, and whoever you hit turns into a silly furry.</p>
-    <p>Still being made, so expect some wet floors.</p>
+    <div class="card tilt">
+      <h2>how it works</h2>
+      <p>Step in a puddle. YEET. Whoever you crash into is now a silly furry. Sorry.</p>
+      <p class="note">still being made, floors are extra wet</p>
+    </div>
 
     <p class="links">
-      <a class="btn" href="https://www.roblox.com/games/109253300187910/Slippery-When-Fur">Play on Roblox</a>
-      <a class="btn plain" href="https://discord.gg/9YH3VqZSPA">Join the Discord</a>
+      <a class="btn" href="https://www.roblox.com/games/109253300187910/Slippery-When-Fur">PLAY IT</a>
+      <a class="btn chat" href="https://discord.gg/9YH3VqZSPA">join the discord</a>
     </p>
 
-    <h2>Game stats</h2>
-    <dl id="stats">
-      <div><dt>Playing now</dt><dd data-key="playing">-</dd></div>
-      <div><dt>Visits</dt><dd data-key="visits">-</dd></div>
-      <div><dt>Favorites</dt><dd data-key="favorites">-</dd></div>
-      <div><dt>Likes</dt><dd data-key="likes">-</dd></div>
-      <div><dt>Dislikes</dt><dd data-key="dislikes">-</dd></div>
-    </dl>
-    <p class="note" id="stamp">Stats are not available right now.</p>
+    <div class="card">
+      <h2>victim count and stuff</h2>
+      <dl>
+        <div><dt>playing now</dt><dd data-key="playing">-</dd></div>
+        <div><dt>visits</dt><dd data-key="visits">-</dd></div>
+        <div><dt>favorites</dt><dd data-key="favorites">-</dd></div>
+        <div><dt>likes</dt><dd data-key="likes">-</dd></div>
+        <div><dt>dislikes</dt><dd data-key="dislikes">-</dd></div>
+      </dl>
+      <p class="note" id="stamp">stats are napping right now</p>
+    </div>
 
-    <h2>Server rules</h2>
-    <ol>
-      <li>Be kind. No bullying, harassment, hate speech or slurs.</li>
-      <li>Keep it clean. No NSFW, gore or creepy content.</li>
-      <li>No spam, mass pings or random self-promo.</li>
-      <li>No scams, shady links or free Robux bait.</li>
-      <li>Do not share anyone's personal info, yours included.</li>
-      <li>No exploiting. Report bugs in the Discord.</li>
-      <li>Use the right channel.</li>
-      <li>If the owner, an admin or a developer asks you to stop, stop.</li>
-      <li>Discord Terms of Service and Roblox Community Standards apply.</li>
-    </ol>
+    <div class="card tilt">
+      <h2>rules (yes, really)</h2>
+      <ol>
+        <li>Be kind. No bullying, harassment, hate speech or slurs.</li>
+        <li>Keep it clean. No NSFW, gore or creepy content.</li>
+        <li>No spam, mass pings or random self-promo.</li>
+        <li>No scams, shady links or free Robux bait.</li>
+        <li>Do not share anyone's personal info, yours included.</li>
+        <li>No exploiting. Report bugs in the Discord.</li>
+        <li>Use the right channel.</li>
+        <li>If the owner, an admin or a developer asks you to stop, stop.</li>
+        <li>Discord Terms of Service and Roblox Community Standards apply.</li>
+      </ol>
+    </div>
+
+    <div class="gang">
+      <img src="img/fur_happy.png" alt="happy cat">
+      <img src="img/fur_love.png" alt="cat with heart eyes">
+      <img src="img/fur_shock.png" alt="shocked cat">
+      <img src="img/fur_slip.png" alt="dizzy cat">
+      <img src="img/fur_cry.png" alt="crying cat">
+    </div>
   </main>
+  <footer>caution: wet floor. you have been warned.</footer>
+  <div class="tape"></div>
   <script src="stats.js"></script>
+  <script src="cat.js"></script>
 </body>
 </html>

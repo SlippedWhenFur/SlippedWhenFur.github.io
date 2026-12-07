@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node .github/get_stats.js
-      - run: mkdir site && cp index.html style.css stats.js icon.png banner.jpg site/ && (cp stats.json site/ || true)
+      - run: mkdir site && cp -r index.html style.css stats.js cat.js icon.png banner.jpg img site/ && (cp stats.json site/ || true)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
